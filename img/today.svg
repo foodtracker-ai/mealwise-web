@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 844" font-family="-apple-system,SF Pro Text,Inter,Helvetica,Arial,sans-serif"><rect width="390" height="844" fill="#0E0F0C"/><text x="32" y="38" fill="#fff" font-size="15" font-weight="600">9:41</text><rect x="318" y="27" width="40" height="14" rx="4" fill="none" stroke="#fff" stroke-opacity=".5"/><rect x="321" y="30" width="28" height="8" rx="2" fill="#fff"/>
+<text x="24" y="100" fill="#8A8D84" font-size="14">Tuesday, 9 Dec</text>
+<text x="24" y="134" fill="#fff" font-size="30" font-weight="700">Today</text>
+<text x="300" y="134" fill="#FF7A1A" font-size="17" font-weight="700">🔥 12</text>
+<rect x="20" y="160" width="350" height="250" rx="28" fill="#1A1C17"/>
+<circle cx="195" cy="285" r="88" fill="none" stroke="#2A2D25" stroke-width="16"/>
+<circle cx="195" cy="285" r="88" fill="none" stroke="#FF7A1A" stroke-width="16" stroke-linecap="round" stroke-dasharray="380 553" transform="rotate(-90 195 285)"/>
+<text x="195" y="282" fill="#fff" font-size="38" font-weight="700" text-anchor="middle">642</text>
+<text x="195" y="308" fill="#8A8D84" font-size="14" text-anchor="middle">kcal left of 1,850</text>
+<g font-size="13">
+<rect x="20" y="428" width="350" height="150" rx="24" fill="#1A1C17"/>
+<text x="40" y="462" fill="#fff" font-weight="600">Protein</text><text x="350" y="462" fill="#8A8D84" text-anchor="end">72 / 110 g</text>
+<rect x="40" y="472" width="310" height="8" rx="4" fill="#2A2D25"/><rect x="40" y="472" width="203" height="8" rx="4" fill="#9BE15D"/>
+<text x="40" y="507" fill="#fff" font-weight="600">Carbs</text><text x="350" y="507" fill="#8A8D84" text-anchor="end">148 / 210 g</text>
+<rect x="40" y="517" width="310" height="8" rx="4" fill="#2A2D25"/><rect x="40" y="517" width="218" height="8" rx="4" fill="#FFC857"/>
+<text x="40" y="552" fill="#fff" font-weight="600">Fat</text><text x="350" y="552" fill="#8A8D84" text-anchor="end">38 / 60 g</text>
+<rect x="40" y="562" width="310" height="8" rx="4" fill="#2A2D25"/><rect x="40" y="562" width="196" height="8" rx="4" fill="#6EC3FF"/>
+</g>
+<text x="24" y="626" fill="#fff" font-size="18" font-weight="700">Meals</text>
+<rect x="20" y="642" width="350" height="72" rx="20" fill="#1A1C17"/><rect x="34" y="654" width="48" height="48" rx="14" fill="#3A2A1A"/><text x="58" y="686" font-size="24" text-anchor="middle">🥣</text>
+<text x="96" y="674" fill="#fff" font-size="15" font-weight="600">Masala oats</text><text x="96" y="694" fill="#8A8D84" font-size="13">Breakfast · 320 kcal</text>
+<rect x="20" y="724" width="350" height="72" rx="20" fill="#1A1C17"/><rect x="34" y="736" width="48" height="48" rx="14" fill="#2A331A"/><text x="58" y="768" font-size="24" text-anchor="middle">🍛</text>
+<text x="96" y="756" fill="#fff" font-size="15" font-weight="600">Rajma chawal</text><text x="96" y="776" fill="#8A8D84" font-size="13">Lunch · 520 kcal</text>
+</svg>
